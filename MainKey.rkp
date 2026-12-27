@@ -2764,7 +2764,7 @@ profile =
 				{
 					 
 					{
-						combo = "Control+C",
+						combo = "",
 						event = "Press",
 						repeatCount = -1,
 					},
@@ -3863,7 +3863,7 @@ profile =
 				{
 					 
 					{
-						combo = "Control+C",
+						combo = "Control+X",
 						event = "Press",
 						repeatCount = -1,
 					},
@@ -16850,7 +16850,7 @@ profile =
 				{
 					 
 					{
-						combo = "Control+C",
+						combo = "",
 						event = "Press",
 						repeatCount = -1,
 					},
@@ -17556,7 +17556,7 @@ profile =
 				{
 					 
 					{
-						combo = "",
+						combo = "Control+C",
 						event = "Press",
 						repeatCount = -1,
 					},
@@ -30096,7 +30096,7 @@ profile =
 			},
 		},
 	},
-	name = "somehitng",
+	name = "MainKey",
 	warnConflicts = true,
 	warnUnremapped = false,
 }
