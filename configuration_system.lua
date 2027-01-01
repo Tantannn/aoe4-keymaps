@@ -132,12 +132,8 @@ configuration =
 	},
 	[89] =  
 	{
-		pending =  
-		{
-			variantUInt = 2,
-		},
 		setting = "physics",
-		variantUInt = 1,
+		variantUInt = 2,
 	},
 	[94] =  
 	{
@@ -500,7 +496,7 @@ configuration =
 		variantUInt = 0,
 	},
 }
-last_modified = 1798474943
+last_modified = 1798792748
 migrations =  
 {
 	SetGen7ShadowsOff =  
